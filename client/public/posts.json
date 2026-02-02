@@ -1,0 +1,11 @@
+{
+  "posts": [
+    {
+      "slug": "hello-world",
+      "title": "Hello World",
+      "date": "2026-02-02T00:00:00.000Z",
+      "excerpt": "The first post on my new blog. A fresh start.",
+      "content": "<h1>Hello World</h1>\n<p>This is the first post on my new blog.</p>\n<p>I&#39;m building this as part of my coding bootcamp journey. The blog itself is a project — learning by doing, shipping something real.</p>\n<h2>Why a blog?</h2>\n<p>A few reasons:</p>\n<ol>\n<li><strong>Documentation</strong> — Capture what I&#39;m learning while it&#39;s fresh</li>\n<li><strong>Reflection</strong> — Writing forces clarity</li>\n<li><strong>Accountability</strong> — Public commits, public progress</li>\n</ol>\n<h2>What&#39;s next?</h2>\n<p>More posts as the bootcamp unfolds. Code, thoughts, the occasional tangent.</p>\n<p>Let&#39;s see where this goes.</p>\n"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "blog",
+  "version": "1.0.0",
+  "description": "Personal blog on GitHub Pages",
+  "type": "module",
+  "scripts": {
+    "dev": "npm run build:posts && npm run dev:client",
+    "dev:client": "npm run dev --prefix client",
+    "build:posts": "node scripts/build-posts.js",
+    "build": "npm run build:posts && npm run build:client",
+    "build:client": "npm run build --prefix client",
+    "preview": "npm run build && npm run preview --prefix client"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "gray-matter": "^4.0.3",
+    "marked": "^15.0.6"
+  }
+}
