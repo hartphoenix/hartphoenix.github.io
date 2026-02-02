@@ -13,7 +13,7 @@ async function loadPosts(): Promise<Post[]> {
   if (!res.ok) throw new Error("Failed to fetch posts");
   const data = await res.json();
   postsCache = data.posts;
-  return postsCache;
+  return data.posts;
 }
 
 export async function fetchPosts(): Promise<PostSummary[]> {
